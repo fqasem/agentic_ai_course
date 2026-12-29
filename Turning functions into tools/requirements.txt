@@ -1,0 +1,13 @@
+jupyterlab
+notebook
+ipywidgets
+python-dotenv
+httpx
+openai
+aisuite==0.1.11
+docstring-parser
+ipython
+Pillow
+qrcode==8.0
+requests
+tabulate
